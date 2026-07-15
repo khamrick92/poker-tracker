@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="116" fill="#071f1a"/>
+  <circle cx="256" cy="256" r="177" fill="#0d3429" stroke="#5ed1a0" stroke-width="12" stroke-dasharray="35 18"/>
+  <path d="M256 105c-20 48-107 96-107 169 0 43 33 77 76 77 12 0 23-3 33-8-7 28-24 45-52 64h100c-28-19-45-36-52-64 10 5 21 8 33 8 43 0 76-34 76-77 0-73-87-121-107-169Z" fill="#f7f1e5"/>
+  <circle cx="256" cy="256" r="38" fill="#5ed1a0"/>
+  <text x="256" y="271" fill="#071f1a" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="44">T</text>
+</svg>

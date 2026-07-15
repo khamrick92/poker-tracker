@@ -1,0 +1,12 @@
+{
+  "name": "Table Stakes — Poker Night Tracker",
+  "short_name": "Table Stakes",
+  "description": "Track poker buy-ins, chip stacks, and final payouts.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#041511",
+  "theme_color": "#071f1a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
